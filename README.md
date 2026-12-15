@@ -1,11 +1,13 @@
-<h2 align="left">Hey there! 👋 I'm Salman Saeed Paul</h2> <h3 align="left">🚀 A Backend-Focused Full Stack Engineer based in the vibrant city of Lahore, Pakistan. I bring tech ideas to life with robust and scalable solutions that make an impact! 🌐</h3>
+<h2 align="left">Hey there! 👋 I'm Salman Saeed Paul</h2> <h3 align="left">🚀 Senior Full Stack Software Engineer (AI Systems) at Esketchers, based in Lahore, Pakistan.</h3>
+
+> 📌 **I now work from [@salmanpaul-esk](https://github.com/salmanpaul-esk).** This account holds my earlier personal projects. Portfolio: [salmansaeedpaul.vercel.app](https://salmansaeedpaul.vercel.app)
 
 <ul>
   <li>👨‍🎓 Graduated in Computer Science from <a href="https://pucit.edu.pk" target="_blank">PUCIT</a></li>
   <li>💼 Interned at <a href="https://www.systemsltd.com" target="_blank">Systems Limited</a></li>
   <li>🔧 Former Junior Software Support Specialist at <a href="https://www.nakisa.com" target="_blank">Nakisa</a></li>
   <li>💻 Former Software Engineer at <a href="https://www.i2cinc.com" target="_blank">i2c Inc.</a></li>
-  <li>🚀 Backend-Focused Full Stack Engineer at <a href="https://www.lulacommerce.com" target="_blank">Lula Commerce</a></li>
+  <li>🚀 Senior Software Engineer at <a href="https://esketchers.com" target="_blank">Esketchers</a>: led backend for <a href="https://www.lulacommerce.com" target="_blank">Lula Commerce</a>, now leading a real-time AI accent converter and a Salesforce-backed agent app</li>
 </ul>
 
 <p>I'm passionate about building systems that are as elegant as they are effective. I thrive on transforming challenges into solutions and pushing the boundaries of what's possible with code.</p>
@@ -51,7 +53,7 @@
 ###
 
 <div align="left">
-  <a href="salmanpal75@gmail.com" target="_blank">
+  <a href="mailto:salmanpal75@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
   <a href="https://www.linkedin.com/in/salman-saeed-paul/" target="_blank">
